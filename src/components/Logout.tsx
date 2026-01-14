@@ -13,7 +13,6 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from '@/components/ui/sidebar'
-import { useAuth } from '@/context/useAuth'
 import toast from 'react-hot-toast'
 
 export function logout() {
@@ -28,7 +27,6 @@ export function logout() {
 
 export function NavUser() {
   const { isMobile } = useSidebar()
-  const { user } = useAuth()
 
   return (
     <SidebarMenu>
@@ -42,13 +40,13 @@ export function NavUser() {
               <Avatar className="h-8 w-8 rounded-lg">
                 <AvatarImage
                   src={'https://api.dicebear.com/9.x/adventurer-neutral/svg'}
-                  alt={user?.username}
+                  alt={"Rusdi"}
                 />
                 <AvatarFallback className="rounded-lg">CN</AvatarFallback>
               </Avatar>
               <div className="grid flex-1 text-left text-sm leading-tight">
-                <span className="truncate font-medium">{user?.username}</span>
-                <span className="truncate text-xs">{user?.email}</span>
+                <span className="truncate font-medium">Rusdi</span>
+                <span className="truncate text-xs">rusdi@gmail.com</span>
               </div>
               <ChevronsUpDown className="ml-auto size-4" />
             </SidebarMenuButton>
