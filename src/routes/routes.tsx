@@ -1,10 +1,10 @@
 import SidebarPage from '@/pages/SidebarPages'
 import { createBrowserRouter, redirect } from 'react-router-dom'
 import ErrorBoundary from '@/components/ErrorBoundary'
-import LoginPages from '@/pages/LoginPages'
 import DashboardPage from '@/pages/DashboardPages'
 import RecordListPage from '@/pages/RecordListPages'
 import InteruptAnalysisPages from '@/pages/InteruptAnalysis'
+import { LoginPages } from '@/pages/LoginPages'
 
 const router = createBrowserRouter([
   {
